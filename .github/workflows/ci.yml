@@ -1,0 +1,13 @@
+name: CI
+on:
+  workflow_dispatch:
+    # 手動実行のみ。
+    # MQL5コンパイラはWindows専用のため、CI自動化には
+    # Windows self-hosted runner または Wine が必要。
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # TODO: MQL5 静的解析ツールをここに追加

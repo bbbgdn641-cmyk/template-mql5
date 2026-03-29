@@ -1,0 +1,13 @@
+# コンパイル済みファイル（バイナリ）
+*.ex5
+*.ex4
+
+# MetaTraderのログ・一時ファイル
+*.log
+*.bak
+Tester/
+*.set
+
+# OS
+.DS_Store
+Thumbs.db
